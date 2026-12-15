@@ -1,0 +1,33 @@
+body { background-color: #f4f6f9; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+.hero { background: linear-gradient(135deg, #0d6efd, #0a58ca); color: #fff; padding: 2.2rem 1rem; border-radius: 0 0 1.5rem 1.5rem; margin-bottom: 2rem; text-align: center; box-shadow: 0 4px 12px rgba(13,110,253,.2); }
+.role-card { transition: transform .2s, box-shadow .2s; cursor: pointer; border-radius: 1rem; border: none; }
+.role-card:hover { transform: translateY(-6px); box-shadow: 0 .75rem 1.5rem rgba(0,0,0,.12); }
+.stat-card { border-radius: 1rem; border: none; transition: transform .2s; }
+.stat-card:hover { transform: translateY(-3px); }
+.section-view { display: none; }
+.nav-tabs .nav-link { font-size: .78rem; padding: .45rem .65rem; }
+.nav-tabs .nav-link.active { border-bottom: 3px solid #0d6efd; background-color: #fff; }
+
+/* Berita Acara */
+#printAreaBeritaAcara { display: none; padding: 20px; font-family: 'Times New Roman', serif; color: #000; font-size: 11pt; line-height: 1.5; }
+.ba-head { text-align: center; border-bottom: 3px double #000; padding-bottom: 8px; margin-bottom: 20px; }
+.ba-head h4 { margin: 0; font-weight: bold; font-size: 14pt; }
+.ba-head h5 { margin: 2px 0; font-weight: bold; font-size: 12pt; }
+.ba-head p { margin: 0; font-size: 10pt; }
+.ba-page { page-break-after: always; min-height: 95vh; }
+.ba-page.last { page-break-after: auto; }
+.ba-title { text-align: center; text-decoration: underline; font-weight: bold; font-size: 12pt; margin-bottom: 12px; }
+.ba-info { width: 100%; margin: 10px 0; font-size: 11pt; }
+.ba-grid { width: 100%; border-collapse: collapse; text-align: center; font-size: 10pt; margin-bottom: 20px; }
+.ba-grid th, .ba-grid td { padding: 6px; }
+.ba-grid th { background: #f2f2f2; }
+.ba-grid.left td:nth-child(2), .ba-grid.left th:nth-child(2) { text-align: left; }
+.ba-grid td.c { text-align: center; }
+.ba-sign { width: 100%; margin-top: 40px; text-align: center; font-size: 11pt; }
+.ba-lines { border: 1px solid #000; min-height: 380px; padding: 12px; background: repeating-linear-gradient(transparent, transparent 31px, #777 31px, #777 32px); }
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff; }
+  #printAreaBeritaAcara { display: block !important; }
+}
